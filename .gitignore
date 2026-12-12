@@ -1,0 +1,4 @@
+# Large data files (GitHub rejects files > 100 MB)
+DataSet.rar
+*.rar
+Code_python/data/*.npy
